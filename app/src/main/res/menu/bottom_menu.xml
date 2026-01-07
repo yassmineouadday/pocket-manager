@@ -1,0 +1,28 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Accueil"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person"
+        android:title="Profil"/>
+
+    <item
+        android:id="@+id/nav_shopping"
+        android:icon="@drawable/ic_shopping_cart"
+        android:title="Courses"/>
+
+    <item
+        android:id="@+id/nav_expenses"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Dépenses"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Se Déconnecter"/>
+
+</menu>
